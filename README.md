@@ -6,8 +6,9 @@
 ---
 
 ## 🎥 Demonstration Video
-*(Upload a 60-second video of Yaisy unlocking via face, looking at your screen, and opening an app to YouTube or GitHub, and link it here!)*
-[![Watch the demo](https://img.youtube.com/vi/YOUR_YOUTUBE_VIDEO_ID/maxresdefault.jpg)](https://youtu.be/YOUR_YOUTUBE_VIDEO_ID)
+*(Click the image below to watch the live demonstration of Yaisy!)*
+
+[![Watch the demo](thumbnail.jpg)](https://youtu.be/YOUR_YOUTUBE_VIDEO_ID)
 
 ---
 
