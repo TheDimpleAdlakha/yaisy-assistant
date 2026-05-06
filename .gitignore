@@ -1,0 +1,34 @@
+# Environment Variables (CRITICAL: Never commit API Keys!)
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Personal Data / Security Training (Do not leak your face online!)
+SECURITY/FACE_lock/SAMPLES/
+SECURITY/FACE_lock/TRAINER/
+
+# Large AI Model Files (Exceeds GitHub 100MB limit)
+NLU/fine_tuned_model/
+NLU/results/
+*.pt
+*.safetensors
+*.bin
+*.h5
+yaisy_data/memory.json
+
+# Temporary Files
+temp_screen.png
+output_image.png
+
+# OS Files
+.DS_Store
+Thumbs.db
